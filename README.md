@@ -3,7 +3,7 @@
   <h1>KINETIQ</h1>
   <p><strong>Vision-based robotic arm teleoperation</strong></p>
   <p>Control a simulated UR5e with your hands, using an ordinary webcam.</p>
-  <p><strong>Phase 10</strong> · Windows x64 · Local-first · Simulation only</p>
+  <p><strong>10 Phases</strong> · Windows x64 · Local-first · Simulation only</p>
   <p>
     <a href="#quick-start">Quick start</a> &nbsp;·&nbsp;
     <a href="#gesture-control">Gesture guide</a> &nbsp;·&nbsp;
