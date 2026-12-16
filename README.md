@@ -63,16 +63,9 @@ git clone https://github.com/ahmedrp-tech/KINETIQ.git
 Set-Location KINETIQ
 ```
 
-If you have the Phase 10 source archive, extract it into a writable folder. For example, if the scripts are directly inside `D:\K KINETIQ`, open PowerShell and run:
+The project root is the folder that contains `setup-kinetiq.cmd`, `start-kinetiq.cmd`, `stop-kinetiq.cmd`, `verify-kinetiq.cmd`, `apps` and `services`. Run every command below from that folder.
 
-```powershell
-Set-Location "D:\K KINETIQ"
-Get-ChildItem *.cmd
-```
-
-The correct root contains `setup-kinetiq.cmd`, `start-kinetiq.cmd`, `stop-kinetiq.cmd`, `verify-kinetiq.cmd`, `apps` and `services`. If extraction created an extra `KINETIQ` folder, enter that folder first.
-
-Before setup, stop any older KINETIQ instance from its own project folder and close its browser tabs. Ports 3000 and 8000 must be free.
+Before setup, stop any older KINETIQ instance and close its browser tabs. Ports 3000 and 8000 must be free.
 
 ### 3. First-time installation
 
@@ -329,12 +322,14 @@ Get-Content .\data\logs\frontend.out.log -Tail 50
 
 KINETIQ uses the pinned UR5e model from MuJoCo Menagerie, MediaPipe Tasks Vision for hand inference, Three.js and Spline Runtime. The **NEXBOT** landing scene is by **aximoris**, licensed under **CC BY 4.0**; attribution, source and license links remain in the application's Credits dialog and the repository credits. The Phase 10 tracking concepts are independently implemented with engineering references documented in CREDITS.md.
 
-Keep third-party copyright notices and license terms when redistributing their assets. The source package does not establish a new project-wide license; repository owners should decide and document distribution terms separately.
+Keep third-party copyright notices and license terms when redistributing their assets. Third-party assets keep their own licenses; this repository does not yet declare a project-wide license for its own code.
 
 ## Contributors
 
 - [**Ahmed Sameh Ibrahim**](https://github.com/ahmedrp-tech)
-- [**ranarabea**](https://github.com/ranarabea) · [**Contributors**](https://github.com/ranarabea/ranarabea/graphs/contributors)
+- [**Rana Rabea**](https://github.com/ranarabea)
+
+Contribution history: [repository contributors graph](https://github.com/ahmedrp-tech/KINETIQ/graphs/contributors).
 
 ---
 
