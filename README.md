@@ -331,9 +331,9 @@ KINETIQ uses the pinned UR5e model from MuJoCo Menagerie, MediaPipe Tasks Vision
 
 Keep third-party copyright notices and license terms when redistributing their assets. The source package does not establish a new project-wide license; repository owners should decide and document distribution terms separately.
 
-## Contributors
 
-- [**ranarabea**](https://github.com/ranarabea) · [**Contributors**](https://github.com/ranarabea/ranarabea/graphs/contributors)
+
+
 
 ---
 
