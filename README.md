@@ -333,7 +333,7 @@ Third-party assets keep their own terms: the UR5e model from MuJoCo Menagerie, M
 ## Contributors
 
 - [**Ahmed Sameh Ibrahim**](https://github.com/ahmedrp-tech)
-- [**Rana Rabea**](https://github.com/ranarabea)
+- [**Rana Rabee Ismail**](https://github.com/ranarabea)
 
 Contribution history: [repository contributors graph](https://github.com/ahmedrp-tech/KINETIQ/graphs/contributors).
 
