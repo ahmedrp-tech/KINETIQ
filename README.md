@@ -322,7 +322,13 @@ Get-Content .\data\logs\frontend.out.log -Tail 50
 
 KINETIQ uses the pinned UR5e model from MuJoCo Menagerie, MediaPipe Tasks Vision for hand inference, Three.js and Spline Runtime. The **NEXBOT** landing scene is by **aximoris**, licensed under **CC BY 4.0**; attribution, source and license links remain in the application's Credits dialog and the repository credits. The Phase 10 tracking concepts are independently implemented with engineering references documented in CREDITS.md.
 
-Keep third-party copyright notices and license terms when redistributing their assets. Third-party assets keep their own licenses; this repository does not yet declare a project-wide license for its own code.
+Keep third-party copyright notices and license terms when redistributing their assets.
+
+## License
+
+KINETIQ's own source and documentation are released under the [MIT License](LICENSE), © 2026 Ahmed Sameh Ibrahim.
+
+Third-party assets keep their own terms: the UR5e model from MuJoCo Menagerie, MediaPipe Tasks Vision, Three.js and the CC BY 4.0 NEXBOT landing scene are attributed with their licenses in [CREDITS.md](CREDITS.md).
 
 ## Contributors
 
