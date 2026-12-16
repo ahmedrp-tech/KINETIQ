@@ -1,0 +1,174 @@
+{
+  "model_name": "UR5e",
+  "nq": 6,
+  "nv": 6,
+  "nu": 6,
+  "joint_count": 6,
+  "joints": [
+    {
+      "name": "shoulder_pan_joint",
+      "joint_id": 0,
+      "type": 3,
+      "limited": true,
+      "range_rad": [
+        -6.28319,
+        6.28319
+      ],
+      "qpos_address": 0,
+      "dof_address": 0
+    },
+    {
+      "name": "shoulder_lift_joint",
+      "joint_id": 1,
+      "type": 3,
+      "limited": true,
+      "range_rad": [
+        -6.28319,
+        6.28319
+      ],
+      "qpos_address": 1,
+      "dof_address": 1
+    },
+    {
+      "name": "elbow_joint",
+      "joint_id": 2,
+      "type": 3,
+      "limited": true,
+      "range_rad": [
+        -3.1415,
+        3.1415
+      ],
+      "qpos_address": 2,
+      "dof_address": 2
+    },
+    {
+      "name": "wrist_1_joint",
+      "joint_id": 3,
+      "type": 3,
+      "limited": true,
+      "range_rad": [
+        -6.28319,
+        6.28319
+      ],
+      "qpos_address": 3,
+      "dof_address": 3
+    },
+    {
+      "name": "wrist_2_joint",
+      "joint_id": 4,
+      "type": 3,
+      "limited": true,
+      "range_rad": [
+        -6.28319,
+        6.28319
+      ],
+      "qpos_address": 4,
+      "dof_address": 4
+    },
+    {
+      "name": "wrist_3_joint",
+      "joint_id": 5,
+      "type": 3,
+      "limited": true,
+      "range_rad": [
+        -6.28319,
+        6.28319
+      ],
+      "qpos_address": 5,
+      "dof_address": 5
+    }
+  ],
+  "actuators": [
+    {
+      "actuator_id": 0,
+      "name": "shoulder_pan",
+      "joint_name": "shoulder_pan_joint",
+      "control_limited": true,
+      "control_range": [
+        -6.2831,
+        6.2831
+      ],
+      "force_limited": true,
+      "force_range": [
+        -150.0,
+        150.0
+      ]
+    },
+    {
+      "actuator_id": 1,
+      "name": "shoulder_lift",
+      "joint_name": "shoulder_lift_joint",
+      "control_limited": true,
+      "control_range": [
+        -6.2831,
+        6.2831
+      ],
+      "force_limited": true,
+      "force_range": [
+        -150.0,
+        150.0
+      ]
+    },
+    {
+      "actuator_id": 2,
+      "name": "elbow",
+      "joint_name": "elbow_joint",
+      "control_limited": true,
+      "control_range": [
+        -3.1415,
+        3.1415
+      ],
+      "force_limited": true,
+      "force_range": [
+        -150.0,
+        150.0
+      ]
+    },
+    {
+      "actuator_id": 3,
+      "name": "wrist_1",
+      "joint_name": "wrist_1_joint",
+      "control_limited": true,
+      "control_range": [
+        -6.2831,
+        6.2831
+      ],
+      "force_limited": true,
+      "force_range": [
+        -28.0,
+        28.0
+      ]
+    },
+    {
+      "actuator_id": 4,
+      "name": "wrist_2",
+      "joint_name": "wrist_2_joint",
+      "control_limited": true,
+      "control_range": [
+        -6.2831,
+        6.2831
+      ],
+      "force_limited": true,
+      "force_range": [
+        -28.0,
+        28.0
+      ]
+    },
+    {
+      "actuator_id": 5,
+      "name": "wrist_3",
+      "joint_name": "wrist_3_joint",
+      "control_limited": true,
+      "control_range": [
+        -6.2831,
+        6.2831
+      ],
+      "force_limited": true,
+      "force_range": [
+        -28.0,
+        28.0
+      ]
+    }
+  ],
+  "velocity_limit_source": "project-policy-not-defined-by-this-MJCF"
+}

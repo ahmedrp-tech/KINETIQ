@@ -1,0 +1,14 @@
+﻿{
+    "repository":  "https://github.com/google-deepmind/mujoco_menagerie.git",
+    "commit":  "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+    "fetched_utc":  "2026-12-15T15:14:22.8157610Z",
+    "model":  "universal_robots_ur5e",
+    "model_files_sha256":  {
+                               "LICENSE":  "e1b2c82e52efbf381403b2b9ae4748157d79ba386d512af1994fcf6821991757",
+                               "README.md":  "0fe8e20c1cd8414e66d2616fb339356431666b75cde1d76533dd1e0c48694af0",
+                               "CHANGELOG.md":  "055e244dc2e73f07e5281cc32188f0f15774f5ce9ef3c05488d81abfa893e641",
+                               "ur5e.xml":  "ad43463cec360519908b557258f30579e68be05df73a7380209d0f5e715a26a4",
+                               "scene.xml":  "0d2dc52383a265909c11e0513b29d464765d9cbd4e01d4b25adcdf9ddb5dadaa"
+                           },
+    "note":  "Captured from the actual first Windows clone; never replace with a floating main reference."
+}

@@ -1,0 +1,18 @@
+{
+  "name": "kinetiq-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "workspaces": [
+    "apps/web"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace @kinetiq/web",
+    "build": "npm run build --workspace @kinetiq/web",
+    "start": "npm run start --workspace @kinetiq/web",
+    "lint": "npm run lint --workspace @kinetiq/web",
+    "typecheck": "npm run typecheck --workspace @kinetiq/web"
+  }
+}

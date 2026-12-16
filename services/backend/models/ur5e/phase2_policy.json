@@ -1,0 +1,1 @@
+{"version":1,"units":"rad/s","max_joint_velocity_rad_s":[0.6,0.6,0.6,0.6,0.6,0.6],"rationale":"Conservative simulation-only policy, not manufacturer limits. Position and actuator bounds come from compiled MJCF."}

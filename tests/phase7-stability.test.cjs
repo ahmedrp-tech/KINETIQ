@@ -1,0 +1,10 @@
+const {test}=require('node:test');
+const assert=require('node:assert/strict');
+const {HandStabilizer}=require(process.argv[2]);
+const {quatAngle}=require(require('node:path').join(require('node:path').dirname(process.argv[2]),'gesture.js'));
+const id=[1,0,0,0];
+test('micro-jitter does not drift from stationarity',()=>{const s=new HandStabilizer();s.update([.5,.5,-2],id,1);for(let i=1;i<=300;i++){const d=i%2?.001:-.001;const p=s.update([.5+d,.5-d,-2+d*4],id,i*33+1);assert.deepEqual(p.position,[.5,.5,-2]);}});
+test('natural movement converges without discontinuity',()=>{const s=new HandStabilizer();s.update([.5,.5,-2],id,1);let p=s.update([.6,.4,-1.8],id,34);assert.ok(p.position[0]>.53&&p.position[0]<.6);for(let i=2;i<20;i++)p=s.update([.6,.4,-1.8],id,33*i+1);assert.ok(Math.abs(p.position[0]-.6)<.004);});
+test('filter resets on rebase and after a gap',()=>{const s=new HandStabilizer();s.update([.5,.5,-2],id,1);s.reset();assert.deepEqual(s.update([.8,.2,-1],id,34).position,[.8,.2,-1]);assert.deepEqual(s.update([.3,.2,-1],id,400).position,[.3,.2,-1]);});
+test('quaternion sign and small rotation noise do not move the wrist',()=>{const s=new HandStabilizer();s.update([.5,.5,-2],id,1);for(let i=1;i<=30;i++){const sign=i%2?1:-1;const q=[sign*Math.cos(.002),sign*Math.sin(.002),0,0];const p=s.update([.5,.5,-2],q,33*i+1);assert.ok(quatAngle(p.orientation,id)<1e-7);}});
+test('large wrist motion is followed on shortest arc',()=>{const s=new HandStabilizer();s.update([.5,.5,-2],id,1);const q=[Math.cos(.3),Math.sin(.3),0,0];let p=s.update([.5,.5,-2],q,34);assert.ok(quatAngle(p.orientation,id)>0&&quatAngle(p.orientation,q)>0);for(let i=2;i<20;i++)p=s.update([.5,.5,-2],q,33*i+1);assert.ok(quatAngle(p.orientation,q)<.013);});

@@ -1,0 +1,6 @@
+# Phase 3A increment 1: compiled visual pipeline
+- Export compiled group-2 mesh vertices/faces and material colors from pinned UR5e MJCF. No new downloaded assets. Source license remains that of the upstream model; retain vendor license and verify redistribution terms before shipping generated assets.
+- GLB uses geom-local compiled coordinates; live authoritative geom position/quaternion supplied by worker. Single root rotation maps Z-up to Y-up. FK test compares body/local transforms with MuJoCo geom transforms at 24 seeded configurations. This is not a browser pixel/FK integration test.
+- Viewer verifies GLB SHA-256 and commit; hides model on missing/mismatched state. Camera presets, orbit/pan/zoom, grid and shadows. Material parameters are approximations; no textures exported yet.
+- Existing FastAPI lifespan correction and command UI remain intact. Runtime replacement adds pose publication and forward refresh; benchmark worker and live worker are distinct. Recheck live runtime speed, six-joint motion, reset/arm, E-stop, disconnect, Home and diagnostics after installation. Phase 2 live acceptance still pending explicit evidence.
+- NEXBOT original export, final landing, TCP/site and joint-axis overlays, collapsible sidebar, browser transform verification and performance profiling remain open. Phase 3B IK/gripper excluded.
