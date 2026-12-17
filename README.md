@@ -259,6 +259,7 @@ KINETIQ/
 ├── scripts/                # Setup, asset generation, verification and startup
 ├── tests/                  # Source and frontend regression tests
 ├── docs/                   # Phase documentation and README images
+├── reports/                # Generated verification and benchmark reports (git-ignored)
 ├── data/                   # Local runtime data (not shared)
 ├── setup-kinetiq.cmd
 ├── start-kinetiq.cmd
