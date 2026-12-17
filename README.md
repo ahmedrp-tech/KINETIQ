@@ -308,6 +308,7 @@ Read the latest diagnostics from PowerShell in the project root:
 
 ```powershell
 Get-Content .\data\logs\backend.err.log -Tail 80
+Get-Content .\data\logs\backend.out.log -Tail 50
 Get-Content .\data\logs\frontend.err.log -Tail 50
 Get-Content .\data\logs\frontend.out.log -Tail 50
 ```
