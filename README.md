@@ -259,7 +259,10 @@ KINETIQ/
 ├── scripts/                # Setup, asset generation, verification and startup
 ├── tests/                  # Source and frontend regression tests
 ├── docs/                   # Phase documentation and README images
+├── reports/                # Generated verification and benchmark reports (git-ignored)
 ├── data/                   # Local runtime data (not shared)
+├── .node-version           # Node.js version pin (26.13.0)
+├── .python-version         # Python version pin (3.11.18)
 ├── setup-kinetiq.cmd
 ├── start-kinetiq.cmd
 ├── stop-kinetiq.cmd
@@ -307,6 +310,7 @@ Read the latest diagnostics from PowerShell in the project root:
 
 ```powershell
 Get-Content .\data\logs\backend.err.log -Tail 80
+Get-Content .\data\logs\backend.out.log -Tail 50
 Get-Content .\data\logs\frontend.err.log -Tail 50
 Get-Content .\data\logs\frontend.out.log -Tail 50
 ```
