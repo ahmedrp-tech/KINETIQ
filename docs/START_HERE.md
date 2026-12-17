@@ -1,16 +1,17 @@
-# Start Here — KINETIQ Phase 9 RC4
+# Start Here
 
-Use the root README.md for the supported complete source release. Earlier
-phase instructions are retained for engineering history only; do not install
-the intermediate phase patches or run their setup scripts.
+Earlier phase instructions are kept for engineering history only. This release
+is installed with the scripts in the repository root, and README.md is the
+supported entry point.
 
-1. Extract the ZIP to a new folder.
-2. Stop any older KINETIQ instance before using ports 3000 and 8000.
-3. From the folder containing package.json and setup-kinetiq.cmd, run
-   setup-kinetiq.cmd once with Internet access.
-4. After successful verification, run start-kinetiq.cmd.
-5. Open http://127.0.0.1:3000. Use Credits to view NEXBOT attribution.
-6. Disarm, finish recordings, then run stop-kinetiq.cmd to shut down.
+1. Check the requirements in README.md: Windows 10/11 x64, Python 3.11 x64 with the `py` launcher, Node.js 26 x64 with npm, Git on PATH, and a Chromium-based browser with webcam and WebGL support.
+2. Clone the repository and enter the project folder: `git clone https://github.com/ahmedrp-tech/KINETIQ.git` then `Set-Location KINETIQ`.
+3. Stop any older KINETIQ instance first. Ports 3000 and 8000 must be free.
+4. From the project root, the folder that contains the four `.cmd` files, run setup once with Internet access: `.\setup-kinetiq.cmd`.
+5. When setup finishes, start the application with `.\start-kinetiq.cmd` and open http://127.0.0.1:3000.
+6. Select **Launch experience**, create the local operator account on first launch, then open **Robot control** and wait for **Online** and **READY**.
+7. To shut down, disarm and finish any recording, then run `.\stop-kinetiq.cmd`.
 
-See PHASE9.md for live acceptance, CREDITS.md in the project root for third-party
-attribution and RELEASE_CHECKS.md for the validation performed for RC4.
+See README.md for the full operator guide, docs/PHASE10.md for live acceptance,
+docs/PHASE10_VALIDATION.md for the automated validation and CREDITS.md for
+third-party attribution.
